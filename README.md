@@ -1,6 +1,12 @@
 # Universal Kummer-Orbit Cartier Delays, Superelliptic Class-Number and r = 24 Extremality Laws, Multi-Dimensional Jacobian Union-Delay, Spin-Double-Cover 2-Adic Flows, and Faa di Bruno Hopf Integrality
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768428.svg)](https://doi.org/10.5281/zenodo.25768428)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
+[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.txt)
+[![Code License: GPL v3](https://img.shields.io/badge/Code-GPLv3-blue.svg)](LICENSE)
+
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25768428](https://doi.org/10.5281/zenodo.25768428) ([Zenodo Record](https://zenodo.org/records/25768428))  
 **MSC (2020):** Primary 11G20, 14L05, 11S80, 16T05; Secondary 11R29, 11N37, 14H40, 15A66, 11L40  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)  
 **Parent Research Archive:** [`Elouderb/operator_theory` (`65939e6`)](https://github.com/Elouderb/operator_theory/tree/65939e6)
@@ -84,7 +90,9 @@ Lean 4 / Mathlib project at pinned commit `65939e6`.
   title  = {Universal Kummer-Orbit Cartier Delays, Superelliptic Class-Number and r = 24 Extremality Laws, Multi-Dimensional Jacobian Union-Delay, Spin-Double-Cover 2-Adic Flows, and Faa di Bruno Hopf Integrality},
   year   = {2026},
   month  = {dec},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25768428},
   url    = {https://github.com/Elouderb/superelliptic-cartier-delays-r24-jacobians-hopf},
-  note   = {Preprint; ORCID: 0009-0003-2902-7856}
+  note   = {Zenodo Preprint (DOI: 10.5281/zenodo.25768428); ORCID: 0009-0003-2902-7856}
 }
 ```
